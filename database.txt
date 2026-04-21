@@ -1,0 +1,15 @@
+Student ID: 1
+Student year: 3
+Student subject: Mathematics
+Student ID: 1
+Student year: 2
+Student subject: CS
+Student ID: 2
+Student year: 3
+Student subject: Finance
+Student ID: 3
+Student year: 4
+Student subject: Art
+Student ID: 4
+Student year: 3
+Student subject: Maths
